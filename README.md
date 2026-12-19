@@ -1,38 +1,36 @@
-# 📊 Dashboard de Vendas no Power BI | Do Excel ao Insight
-💡 Projeto focado em transformar dados em decisões estratégicas com visualização interativa.
+# Dashboard de vendas em Power BI
 
-Projeto completo de análise de dados com Power BI, desde a limpeza no Excel até a geração de insights estratégicos.
+Como o faturamento evoluiu ao longo dos meses e quais marcas venderam mais unidades? Desenvolvi este painel para comparar o desempenho comercial de junho de 2017 a agosto de 2019, com uma visão por período, marca, produto e continente.
 
-## 🎯 Objetivo
-Transformar dados brutos em insights que apoiem a tomada de decisão.
+[Assistir à demonstração no YouTube](https://youtu.be/E64vsx13HKA) · [Ver a captura original do Power BI](./Captura%20de%20tela%202026-04-17%20014933.png)
 
-## 🛠️ Ferramentas
-- Power BI
-- Power Query
-- Excel
+## Vendas em números
 
-## 📊 Principais Análises
-- Faturamento total
-- Evolução mensal e anual
-- Desempenho por vendedores
-- Análise por produtos e regiões
+![Faturamento de $ 317,95 mil. Hashtag Toys lidera com 8,9 mil unidades, seguida por Southridge Video com 6 mil.](docs/vendas.svg)
 
-## 📸 Preview do Dashboard
-![Dashboard](./Captura%20de%20tela%202026-04-17%20014933.png)
+O gráfico resume os valores arredondados da captura original. O símbolo monetário segue a exibição do painel.
 
-## 🎥 Vídeo do Projeto
-https://youtu.be/E64vsx13HKA
+## Como interpretar o painel
 
-## 📈 Insights Gerados
-- Identificação de padrões de vendas
-- Comparação de performance entre vendedores
-- Análise de produtos mais rentáveis
+| Pergunta comercial | O que o painel mostra |
+| --- | --- |
+| Quando o faturamento atingiu o pico? | Novembro de 2017, com cerca de $ 33 mil. |
+| Qual foi a diferença entre as duas marcas líderes? | A Hashtag Toys vendeu cerca de 2,9 mil unidades a mais que a Southridge Video. |
+| Qual produto liderou em quantidade vendida? | Hand Games women M400 Amarelo. |
+| Como o faturamento se distribuiu geograficamente? | O mapa compara os continentes pelo tamanho dos círculos. |
 
+**Para investigar o pico de novembro**, eu compararia a quantidade vendida e o preço médio por produto com os meses vizinhos. Isso ajudaria a distinguir um aumento de volume de uma mudança na composição das vendas.
 
-## ⚠️ Observação
-O arquivo .pbix não foi disponibilizado neste repositório.  
-Para visualizar o projeto completo e interativo, acesse o vídeo demonstrativo abaixo.
-Interativo, desse vídeo demonstrativo à abaixo.
+A liderança em unidades vendidas, por si só, não indica maior rentabilidade. Para avaliar a margem, seria preciso comparar receita e custos. Como 2017 e 2019 têm cobertura parcial, comparações anuais também exigem períodos equivalentes.
 
-## 🎥 Demonstração
-[▶️ Assistir no YouTube](https://youtu.be/E64vsx13HKA)
+## Ferramentas e etapas
+
+1. **Excel** — organização e limpeza inicial da base de vendas.
+2. **Power Query** — preparação e transformação dos dados para análise.
+3. **Power BI** — criação dos cartões de indicadores, gráficos de vendas e mapa de faturamento.
+
+## Acesso ao projeto
+
+A demonstração em vídeo apresenta o painel em uso. O arquivo `.pbix` não está disponível neste repositório.
+
+**Marcos Feitosa** · Análise de Dados e Business Intelligence
