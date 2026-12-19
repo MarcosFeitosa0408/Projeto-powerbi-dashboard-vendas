@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">
+<title id="title">Vendas de junho de 2017 a agosto de 2019</title>
+<desc id="desc">Hashtag Toys lidera o volume com 8,9 mil unidades, seguida por Southridge Video com 6 mil.</desc>
+<rect width="1000" height="540" rx="18" fill="#081932"/>
+<g font-family="DejaVu Sans, sans-serif" fill="white">
+<g fill="#66e5da" font-size="16" letter-spacing="2"><text x="40" y="44">FATURAMENTO</text><text x="378" y="44">PRODUTO MAIS VENDIDO</text></g>
+<g font-size="28" font-weight="bold"><text x="40" y="90">$ 317,95 mil</text><text x="378" y="90">Hand Games women M400 Amarelo</text></g>
+<path d="M40 123H960" stroke="#304966"/>
+<text x="40" y="166" font-size="24" font-weight="bold">Unidades vendidas por marca</text>
+<text x="960" y="166" text-anchor="end" fill="#c7d8ef" font-size="18">Jun 2017 – Ago 2019</text>
+<g transform="translate(0 194)"><text x="40" y="20" font-size="19">Hashtag Toys</text><rect x="277" width="578.5" height="24" rx="4" fill="#39dfc5"/><text x="868.5" y="20" font-size="19">8,9 mil</text></g>
+<g transform="translate(0 237)"><text x="40" y="20" font-size="19">Southridge Video</text><rect x="277" width="390" height="24" rx="4" fill="#84bafa"/><text x="680" y="20" font-size="19">6,0 mil</text></g>
+<g transform="translate(0 280)"><text x="40" y="20" font-size="19">Contoso</text><rect x="277" width="169" height="24" rx="4" fill="#84bafa"/><text x="459" y="20" font-size="19">2,6 mil</text></g>
+<g transform="translate(0 323)"><text x="40" y="20" font-size="19">Litware</text><rect x="277" width="130" height="24" rx="4" fill="#84bafa"/><text x="420" y="20" font-size="19">2,0 mil</text></g>
+<g transform="translate(0 366)"><text x="40" y="20" font-size="19">Proseware</text><rect x="277" width="84.5" height="24" rx="4" fill="#84bafa"/><text x="374.5" y="20" font-size="19">1,3 mil</text></g>
+<g transform="translate(0 409)"><text x="40" y="20" font-size="19">Wide World Importers</text><rect x="277" width="45.5" height="24" rx="4" fill="#84bafa"/><text x="335.5" y="20" font-size="19">0,7 mil</text></g>
+<g transform="translate(0 452)"><text x="40" y="20" font-size="19">Northwind Traders</text><rect x="277" width="26" height="24" rx="4" fill="#84bafa"/><text x="316" y="20" font-size="19">0,4 mil</text></g>
+<text x="40" y="516" font-size="15" fill="#bfcee1">Fonte: painel de vendas em Power BI de Marcos Feitosa. Valores arredondados conforme a captura original.</text>
+</g></svg>
